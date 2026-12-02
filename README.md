@@ -38,7 +38,7 @@
   <b>Tecnologías Core del Proyecto:</b><br><br>
   <img src="https://skillicons.dev/icons?i=js,html,css,supabase,cloudflare,postgres" alt="Tech Stack OmniGestión" />
   <br><br>
-  <a href="https://omnigestion.pages.dev"><img src="https://img.shields.io/badge/Explorar_OmniGesti%C3%B3n-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="OmniGestión Live" /></a>
+  <a href="--------"><img src="https://img.shields.io/badge/Explorar_OmniGesti%C3%B3n-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="OmniGestión Live" /></a>
   <img src="https://img.shields.io/badge/Arquitectura-Multi--Tenant_%7C_RLS_100%25-0F172A?style=for-the-badge" alt="Multi-Tenant RLS" />
   <img src="https://img.shields.io/badge/IA_Integrada-OmniIA_%2B_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="OmniIA" />
   <br><br>
