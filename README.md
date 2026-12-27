@@ -1,16 +1,13 @@
-<!-- BANNER RESPONSIVO (PC & MÓVIL | DARK & LIGHT MODE) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:06B6D4&height=210&section=header&text=Angel%20Rojas%20(MasterKs)&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20SaaS%20%E2%80%A2%20Desktop%20%E2%80%A2%20IA%20H%C3%ADbrida%20%26%20Visi%C3%B3n%20Artificial&descAlignY=62&descSize=15" width="100%" alt="Banner Angel Rojas MasterKs" />
-
+  <h1>⚡ ¡Hola! Soy Angel Rojas (MasterKs) ⚡</h1>
   <h3>👨‍💻 Desarrollador Full Stack, SaaS &amp; Desktop | 🤖 IA Híbrida &amp; Visión Artificial | ⚙️ Especialista en Optimización</h3>
   <p><i>"Transformando ideas complejas en software escalable, seguro, automatizado y de alto rendimiento"</i> 🚀</p>
 
   <br>
 
-  <!-- BOTONES DE CONTACTO Y ECOSISTEMA (SE ADAPTAN AUTOMÁTICAMENTE EN TELÉFONO) -->
+  <!-- SOLO BOTONES CON ENLACE REAL -->
   <p>
     <a href="https://omnigestion.pages.dev"><img src="https://img.shields.io/badge/OmniGesti%C3%B3n_SaaS-0284C7?style=for-the-badge&logo=cloudflare&logoColor=white" alt="OmniGestión SaaS" /></a>
-    <a href="https://asignacionderutas.shop"><img src="https://img.shields.io/badge/Gesti%C3%B3n_de_Rutas-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Gestión de Rutas" /></a>
     <a href="https://wa.me/584128422856"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
     <a href="https://www.youtube.com/@Trading-Binarias-Forex"><img src="https://img.shields.io/badge/Trading_%26_Forex-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Trading" /></a>
     <a href="https://www.youtube.com/@MasterKsGaming"><img src="https://img.shields.io/badge/Gaming_%26_Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Gaming" /></a>
@@ -20,16 +17,16 @@
 
   <br>
 
-  <!-- MENÚ DE NAVEGACIÓN RÁPIDA -->
+  <!-- NAVEGACIÓN INTERNA LIMPIA (100% RESPONSIVA EN TELÉFONO Y PC) -->
   <p>
-    <a href="#acerca-de-mi"><img src="https://img.shields.io/badge/%F0%9F%93%8C_Perfil-1E293B?style=flat-square" alt="Perfil" /></a>
-    <a href="#portafolio-rapido"><img src="https://img.shields.io/badge/%F0%9F%97%82%EF%B8%8F_Portafolio-1E293B?style=flat-square" alt="Portafolio" /></a>
-    <a href="#comercial-saas"><img src="https://img.shields.io/badge/%F0%9F%9A%80_SaaS_%26_POS-0284C7?style=flat-square" alt="SaaS y POS" /></a>
-    <a href="#ia-hardware"><img src="https://img.shields.io/badge/%F0%9F%A4%96_IA_%26_Stream_Deck-7C3AED?style=flat-square" alt="IA y Hardware" /></a>
-    <a href="#corporativo"><img src="https://img.shields.io/badge/%F0%9F%8F%9B%EF%B8%8F_Corporativo-0F766E?style=flat-square" alt="Corporativo" /></a>
-    <a href="#stack"><img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Stack-1E293B?style=flat-square" alt="Stack" /></a>
-    <a href="#servicios"><img src="https://img.shields.io/badge/%F0%9F%92%BC_Servicios-1E293B?style=flat-square" alt="Servicios" /></a>
-    <a href="#apoyo"><img src="https://img.shields.io/badge/%F0%9F%92%96_Apoyo-DC2626?style=flat-square" alt="Apoyo" /></a>
+    <a href="#acerca-de-mi"><b>📌 Perfil</b></a> &nbsp;·&nbsp;
+    <a href="#portafolio-rapido"><b>🗂️ Portafolio</b></a> &nbsp;·&nbsp;
+    <a href="#comercial-saas"><b>🚀 SaaS &amp; POS</b></a> &nbsp;·&nbsp;
+    <a href="#ia-hardware"><b>🤖 IA &amp; Stream Deck</b></a> &nbsp;·&nbsp;
+    <a href="#corporativo"><b>🏛️ Corporativo</b></a> &nbsp;·&nbsp;
+    <a href="#stack"><b>🛠️ Stack</b></a> &nbsp;·&nbsp;
+    <a href="#servicios"><b>💼 Servicios</b></a> &nbsp;·&nbsp;
+    <a href="#apoyo"><b>💖 Apoyo</b></a>
   </p>
 </div>
 
@@ -43,15 +40,13 @@
 * 🌐 **Arquitectura SaaS &amp; Ingeniería de Software (+6 años):** Diseño y despliegue en producción de plataformas web multi-tenant PWA, sistemas POS ejecutables para Windows, ecosistemas PC + Android y APIs serverless en Cloudflare Edge.
 * 🤖 **IA Híbrida, Agentes &amp; Visión por Computadora:** Desarrollo de asistentes inteligentes en tiempo real combinando modelos en la nube (Gemini Live) y LLMs locales (`.gguf` / CUDA), interfaces espaciales 3D, Face ID y control del PC mediante gestos.
 * 🔐 **Seguridad &amp; Licenciamiento Propio:** Implementación de aislamiento multi-tenant en PostgreSQL (`RLS + FORCE RLS`), auditoría en bases de datos y licenciamiento comercial vinculado al hardware (**HWID / Machine ID**) con firmas criptográficas **RSA-2048 / RSA-PSS-SHA256**.
-* 🏢 **Sistemas Corporativos, Logísticos e Institucionales:** Desarrollo de soluciones reales para administración de contratos (flujo estructurado estilo SAP), gestión operativa de rutas en la web y plataformas académicas MVC.
-* 🛠️ **Soporte Técnico &amp; Capacitación:** Diagnóstico de hardware, optimización extrema de Windows (Lite/Modded), reducción de latencia en red y formación en Excel Avanzado y bases de datos.
+* 🏢 **Sistemas Corporativos e Institucionales:** Desarrollo de soluciones a medida para control de contratos (flujo estructurado estilo SAP), control operativo de rutas y plataformas académicas web MVC.
+* 🛠️ **Soporte Técnico &amp; Capacitación:** Diagnóstico de hardware, optimización avanzada de Windows (Lite/Modded), reducción de latencia en red y formación en Excel Avanzado y bases de datos.
 
 ---
 
 <a id="portafolio-rapido"></a>
 ## 🗂️ Vista Rápida de Sistemas
-
-> Tabla optimizada para lectura rápida en teléfono y PC. Haz clic en los proyectos debajo para ver su arquitectura completa.
 
 | 🚀 Sistema | 🧩 Categoría | 🟢 Estado |
 | :--- | :--- | :--- |
@@ -59,9 +54,9 @@
 | **Sistema POS Comercial** | Desktop Instalable (`.exe`) | 🟢 Producción `v6` |
 | **JARVIS × ITACHI** | IA Dual, Visión Artificial &amp; UI 3D | 🟢 Producción `Mark LVII` |
 | **Angel Deck** | Stream Deck PC + Android (USB/Wi-Fi) | 🟢 Producción `v1.12.0` |
-| **Gestión de Rutas** | Logística &amp; Operación Web | 🟢 En Producción |
 | **Control de Contratos** | Gestión Corporativa Estilo SAP (Python) | 🟢 Operativo |
-| **Gestión Escolar MVC** | Plataforma Académica Web (PHP/MySQL) | 🟢 100% Operativo |
+| **Sistema Escolar MVC** | Plataforma Académica Web (PHP/MySQL) | 🟢 100% Operativo |
+| **Control de Rutas Web** | Operación y Logística Privada | 🟢 En Producción |
 
 ---
 
@@ -70,7 +65,7 @@
 
 <blockquote>
   <h3>🌐 OmniGestión SaaS — Plataforma Comercial Multi-Tenant (10 Rubros · Mensual)</h3>
-  <p>☁️ <b>¿Qué es?</b> Ecosistema SaaS en la nube (<b>PWA Mobile-First</b> con soporte offline) para digitalizar y administrar comercios desde cualquier teléfono o PC sin instalaciones, con <b>10 plantillas especializadas por rubro</b>.</p>
+  <p>☁️ <b>¿Qué es?</b> Ecosistema SaaS en la nube (<b>PWA Mobile-First</b> con cola offline) para digitalizar y administrar comercios desde cualquier teléfono o PC sin instalaciones, con <b>10 plantillas especializadas por rubro</b>.</p>
 
   <ul>
     <li>🏪 <b>10 Rubros Activos:</b> Autolavado, Barbería, Batidos, Gimnasio, Heladería, Restaurante, Tienda, Uñas, Licorería/Charcutería y <b>Streaming &amp; Pantallas</b>.</li>
@@ -90,17 +85,11 @@
   </details>
 
   <br>
-  <b>🛠️ Stack Core:</b><br><br>
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,vite,supabase,cloudflare,postgres&perline=5" alt="Tech Stack OmniGestión" />
-  <br><br>
+  <p>🟢 <b>Producción v70.26</b> &nbsp;·&nbsp; 🏪 <b>10 Rubros</b> &nbsp;·&nbsp; 🔒 <b>95 Tablas RLS / 108 RPCs</b> &nbsp;·&nbsp; ✨ <b>OmniIA Gemini 3.1+</b></p>
 
-  <p>
-    <a href="https://omnigestion.pages.dev"><img src="https://img.shields.io/badge/Abrir_OmniGesti%C3%B3n-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="OmniGestión Live" /></a>
-    <img src="https://img.shields.io/badge/Rubros-10_Plantillas-0284C7?style=for-the-badge" alt="10 Rubros" />
-    <img src="https://img.shields.io/badge/RLS-95_Tablas_%7C_108_RPCs-0F172A?style=for-the-badge&logo=postgresql&logoColor=white" alt="RLS" />
-    <img src="https://img.shields.io/badge/IA-OmniIA_Gemini_3.1%2B-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="OmniIA" />
-    <img src="https://img.shields.io/badge/Estado-Producci%C3%B3n_v70.26-16A34A?style=for-the-badge" alt="Producción" />
-  </p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,vite,supabase,cloudflare,postgres&perline=5" alt="Stack OmniGestión" /></a>
+  <br><br>
+  <a href="https://omnigestion.pages.dev"><img src="https://img.shields.io/badge/Abrir_OmniGesti%C3%B3n-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir OmniGestión" /></a>
 </blockquote>
 
 <br>
@@ -112,20 +101,15 @@
   <ul>
     <li>📦 <b>Ediciones Base &amp; Premium:</b> Escalable según el tamaño del comercio, con control de inventario en tiempo real y gestión de servicios.</li>
     <li>📊 <b>Control Administrativo:</b> Auditoría detallada de movimientos, reportes operativos y administración de planes de financiamiento.</li>
-    <li>⚡ <b>Rendimiento Ultraligero:</b> Mínimo consumo de RAM y CPU, ideal para operar con total estabilidad en equipos comerciales de bajos requisitos.</li>
+    <li>⚡ <b>Rendimiento Ultraligero:</b> Mínimo consumo de RAM y CPU, ideal para operar con fluidez y estabilidad en equipos comerciales de bajos requisitos.</li>
   </ul>
 
   <br>
-  <b>🛠️ Stack Core:</b><br><br>
-  <img src="https://skillicons.dev/icons?i=py,flutter,sqlite&perline=5" alt="Tech Stack POS" />
-  <br><br>
+  <p>🟢 <b>Producción v6</b> &nbsp;·&nbsp; 🪟 <b>Ejecutable Windows</b> &nbsp;·&nbsp; 📦 <b>Ediciones Base &amp; Premium</b></p>
 
-  <p>
-    <a href="https://www.youtube.com/watch?v=8_pH2vNMaZI"><img src="https://img.shields.io/badge/Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo POS" /></a>
-    <img src="https://img.shields.io/badge/Instalable-Ejecutable_Windows-0F172A?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-    <img src="https://img.shields.io/badge/Ediciones-Base_%26_Premium-2563EB?style=for-the-badge" alt="Ediciones POS" />
-    <img src="https://img.shields.io/badge/Estado-Producci%C3%B3n_v6-16A34A?style=for-the-badge" alt="Producción" />
-  </p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=py,flutter,sqlite&perline=5" alt="Stack POS" /></a>
+  <br><br>
+  <a href="https://www.youtube.com/watch?v=8_pH2vNMaZI"><img src="https://img.shields.io/badge/Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo POS" /></a>
 </blockquote>
 
 ---
@@ -155,18 +139,11 @@
   </details>
 
   <br>
-  <b>🛠️ Stack Core:</b><br><br>
-  <img src="https://skillicons.dev/icons?i=py,qt,sqlite,fastapi,opencv&perline=5" alt="Tech Stack Jarvis Itachi" />
-  <br><br>
+  <p>🟢 <b>Mark LVII</b> &nbsp;·&nbsp; 👁️ <b>JARVIS ↔ ITACHI PRO</b> &nbsp;·&nbsp; 🧠 <b>Gemini Live + .gguf Local</b> &nbsp;·&nbsp; 🧩 <b>87 Plugins · 16 DBs</b></p>
 
-  <p>
-    <a href="https://www.youtube.com/watch?v=N3RAyDBUNJI"><img src="https://img.shields.io/badge/Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo Jarvis" /></a>
-    <img src="https://img.shields.io/badge/Modo_Dual-JARVIS_%E2%86%94_ITACHI-DC2626?style=for-the-badge" alt="Modo Dual" />
-    <img src="https://img.shields.io/badge/IA_H%C3%ADbrida-Gemini_%2B_LLMs_Locales-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="IA Híbrida" />
-    <img src="https://img.shields.io/badge/Visi%C3%B3n-Gestos_%26_Face_ID-7C3AED?style=for-the-badge&logo=opencv&logoColor=white" alt="Visión" />
-    <img src="https://img.shields.io/badge/Modular-87_Plugins_%7C_16_DBs-0F172A?style=for-the-badge" alt="Plugins" />
-    <img src="https://img.shields.io/badge/Estado-Mark_LVII-16A34A?style=for-the-badge" alt="Mark LVII" />
-  </p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=py,qt,sqlite,fastapi,opencv&perline=5" alt="Stack Jarvis Itachi" /></a>
+  <br><br>
+  <a href="https://www.youtube.com/watch?v=N3RAyDBUNJI"><img src="https://img.shields.io/badge/Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo Jarvis" /></a>
 </blockquote>
 
 <br>
@@ -192,57 +169,26 @@
   </details>
 
   <br>
-  <b>🛠️ Stack Core:</b><br><br>
-  <img src="https://skillicons.dev/icons?i=electron,js,html,css,nodejs,android,powershell&perline=5" alt="Tech Stack Angel Deck" />
-  <br><br>
+  <p>🟢 <b>Producción v1.12.0</b> &nbsp;·&nbsp; 🔌 <b>USB/ADB &amp; Wi-Fi QR</b> &nbsp;·&nbsp; 🎛️ <b>12 Páginas · 13 Acciones · 59 Presets</b> &nbsp;·&nbsp; 🔐 <b>RSA-2048 + Machine ID</b></p>
 
-  <p>
-    <img src="https://img.shields.io/badge/Conexi%C3%B3n-USB_ADB_%7C_Wi--Fi_QR-0F172A?style=for-the-badge&logo=android&logoColor=white" alt="Conexión" />
-    <img src="https://img.shields.io/badge/Motor-12_P%C3%A1ginas_%7C_13_Acciones-0284C7?style=for-the-badge" alt="Motor" />
-    <img src="https://img.shields.io/badge/Audio-PCM_48kHz_Remoto-EA580C?style=for-the-badge" alt="Audio" />
-    <img src="https://img.shields.io/badge/Licencia-RSA--2048_%2B_Machine_ID-2563EB?style=for-the-badge" alt="Licencia" />
-    <img src="https://img.shields.io/badge/Estado-Producci%C3%B3n_v1.12.0-16A34A?style=for-the-badge" alt="Producción" />
-  </p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=electron,js,html,css,nodejs,android,powershell&perline=5" alt="Stack Angel Deck" /></a>
 </blockquote>
 
 ---
 
 <a id="corporativo"></a>
-## 🏛️ Sistemas Corporativos, Logísticos &amp; Institucionales
+## 🏛️ Sistemas Corporativos &amp; Institucionales
 
 <blockquote>
-  <h3>🗺️ Sistema Web de Gestión y Asignación de Rutas (En Producción)</h3>
-  <p>🚚 <b>¿Qué es?</b> Plataforma web desplegada en internet para digitalizar la planificación, asignación y control operativo diario de rutas de trabajo.</p>
+  <h3>📑 Sistema de Control de Contratos Corporativos (Estilo SAP · Python)</h3>
+  <p>🏢 <b>¿Qué es?</b> Aplicación de escritorio desarrollada en <b>Python</b> orientada al registro, control y administración estructurada de contratos y procesos operativos, inspirada en el flujo administrativo del entorno <b>SAP</b> (referencia operativa de la industria petrolera / PDVSA).</p>
   <ul>
-    <li>📍 <b>Operación Centralizada:</b> Acceso desde teléfono o PC para coordinar asignaciones logísticas en tiempo real sin hojas dispersas.</li>
-    <li>⚡ <b>Trazabilidad Diaria:</b> Agiliza el despacho y la toma de decisiones operativas directamente en campo.</li>
+    <li>📂 <b>Control Contractual:</b> Organización estructurada de expedientes, seguimiento operativo y validaciones administrativas.</li>
+    <li>📊 <b>Estándar Corporativo Ágil:</b> Lleva la trazabilidad de un flujo estilo SAP a una herramienta independiente, rápida y adaptable.</li>
   </ul>
   <br>
-  <p>
-    <a href=""><img src="https://img.shields.io/badge/Visitar_Plataforma_Web-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Gestión de Rutas" /></a>
-    <img src="https://img.shields.io/badge/Enfoque-Log%C3%ADstica_%26_Operaciones-0F172A?style=for-the-badge" alt="Logística" />
-    <img src="https://img.shields.io/badge/Estado-En_Producci%C3%B3n-16A34A?style=for-the-badge" alt="Producción" />
-  </p>
-</blockquote>
-
-<br>
-
-<blockquote>
-  <h3>📑 Sistema de Gestión de Contratos Corporativos (Estilo SAP · Python)</h3>
-  <p>🏢 <b>¿Qué es?</b> Software de escritorio desarrollado en <b>Python</b> orientado al control estructurado de contratos y flujos administrativos, inspirado en el entorno corporativo <b>SAP</b> (referencia operativa de la industria petrolera / PDVSA).</p>
-  <ul>
-    <li>📂 <b>Control Contractual:</b> Registro estructurado de expedientes, seguimiento operativo y validaciones administrativas.</li>
-    <li>📊 <b>Estándar Corporativo Ágil:</b> Lleva la lógica y trazabilidad de un flujo estilo SAP a una herramienta independiente, rápida y adaptable.</li>
-  </ul>
-  <br>
-  <b>🛠️ Stack Core:</b><br><br>
-  <img src="https://skillicons.dev/icons?i=py,sqlite&perline=5" alt="Tech Stack Contratos" />
-  <br><br>
-  <p>
-    <img src="https://img.shields.io/badge/Flujo-Estilo_SAP_Corporativo-1D4ED8?style=for-the-badge" alt="Estilo SAP" />
-    <img src="https://img.shields.io/badge/M%C3%B3dulo-Gesti%C3%B3n_de_Contratos-0F172A?style=for-the-badge" alt="Contratos" />
-    <img src="https://img.shields.io/badge/Estado-Operativo-16A34A?style=for-the-badge" alt="Operativo" />
-  </p>
+  <p>🟢 <b>Operativo</b> &nbsp;·&nbsp; 🏢 <b>Flujo Estilo SAP</b> &nbsp;·&nbsp; 📑 <b>Gestión Contractual</b></p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=py,sqlite&perline=5" alt="Stack Contratos" /></a>
 </blockquote>
 
 <br>
@@ -256,14 +202,16 @@
     <li>🔒 <b>Blindaje &amp; Licencia HWID:</b> PDO (Prepared Statements), Bcrypt, auditoría automática con <b>Triggers en MySQL 3FN</b> y licenciamiento <b>HWID + RSA-PSS-SHA256 + HMAC</b> verificado en PHP puro.</li>
   </ul>
   <br>
-  <b>🛠️ Stack Core:</b><br><br>
-  <img src="https://skillicons.dev/icons?i=php,mysql,html,css,bootstrap,js,py&perline=5" alt="Tech Stack Escolar" />
-  <br><br>
-  <p>
-    <img src="https://img.shields.io/badge/Arquitectura-PHP_8_MVC_%7C_MySQL_3FN-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP MVC" />
-    <img src="https://img.shields.io/badge/Licencia-HWID_%2B_RSA--PSS--SHA256-0F172A?style=for-the-badge" alt="RSA" />
-    <img src="https://img.shields.io/badge/Estado-100%25_Operativo-16A34A?style=for-the-badge" alt="Operativo" />
-  </p>
+  <p>🟢 <b>100% Operativo</b> &nbsp;·&nbsp; 🐘 <b>PHP 8 MVC &amp; MySQL 3FN</b> &nbsp;·&nbsp; 🔐 <b>HWID + RSA-PSS-SHA256</b></p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=php,mysql,html,css,bootstrap,js,py&perline=5" alt="Stack Escolar" /></a>
+</blockquote>
+
+<br>
+
+<blockquote>
+  <h3>🗺️ Sistema Web de Control y Asignación de Rutas (Uso Privado en Producción)</h3>
+  <p>🚚 Plataforma web privada actualmente en producción para planificación, control operativo y asignación diaria de rutas laborales desde teléfono o computadora.</p>
+  <p>🟢 <b>En Producción</b> &nbsp;·&nbsp; 📍 <b>Logística &amp; Operación Diaria</b> &nbsp;·&nbsp; 🔒 <b>Acceso Privado</b></p>
 </blockquote>
 
 ---
@@ -274,26 +222,26 @@
 <div align="center">
 
   <b>🌐 Web, SaaS &amp; Frameworks</b><br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,angular,php,bootstrap,nodejs,fastapi&perline=6" alt="Web Stack" />
+  <a href="#-"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,angular,php,bootstrap,nodejs,fastapi&perline=6" alt="Web Stack" /></a>
   <br><br>
 
   <b>🖥️ Desktop, Móvil &amp; Bases de Datos</b><br><br>
-  <img src="https://skillicons.dev/icons?i=py,electron,flutter,dart,android,qt,postgres,supabase,mysql,sqlite,powershell,bash&perline=6" alt="Desktop & DB Stack" />
+  <a href="#-"><img src="https://skillicons.dev/icons?i=py,electron,flutter,dart,android,qt,postgres,supabase,mysql,sqlite,powershell,bash&perline=6" alt="Desktop & DB Stack" /></a>
   <br><br>
 
   <b>☁️ Cloud, DevOps &amp; Herramientas</b><br><br>
-  <img src="https://skillicons.dev/icons?i=cloudflare,vscode,linux,docker,git,github,postman&perline=6" alt="Cloud & DevOps Stack" />
+  <a href="#-"><img src="https://skillicons.dev/icons?i=cloudflare,vscode,linux,docker,git,github,postman&perline=6" alt="Cloud & DevOps Stack" /></a>
   <br><br>
 
   <b>🧠 IA, Visión Artificial, Seguridad &amp; QA</b><br><br>
   <p>
-    <img src="https://img.shields.io/badge/Google_Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-    <img src="https://img.shields.io/badge/LLMs_Locales-llama.cpp_%2F_GGUF-1E293B?style=for-the-badge" alt="LLMs Locales" />
-    <img src="https://img.shields.io/badge/Computer_Vision-OpenCV_%2B_MediaPipe-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-    <img src="https://img.shields.io/badge/PostgreSQL-RLS_%2B_FORCE_RLS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="RLS" />
-    <img src="https://img.shields.io/badge/Licenciamiento-RSA--2048_%2B_HWID-0F172A?style=for-the-badge" alt="RSA HWID" />
-    <img src="https://img.shields.io/badge/QA_E2E-Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
-    <img src="https://img.shields.io/badge/Lua_Scripting-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+    ✨ <code>Google Gemini API</code> &nbsp;·&nbsp;
+    🦙 <code>llama.cpp / GGUF (CUDA)</code> &nbsp;·&nbsp;
+    👁️ <code>OpenCV + MediaPipe</code> &nbsp;·&nbsp;
+    🛡️ <code>PostgreSQL RLS / FORCE RLS</code><br>
+    🔐 <code>Licenciamiento RSA-2048 &amp; HWID</code> &nbsp;·&nbsp;
+    🧪 <code>Playwright E2E</code> &nbsp;·&nbsp;
+    🌙 <code>Lua Scripting</code>
   </p>
 
 </div>
@@ -349,26 +297,17 @@ Si **OmniGestión SaaS**, mi **Sistema POS**, **JARVIS × ITACHI**, **Angel Deck
 
 <blockquote>
   <h4>🌍 Apoyo Internacional</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Binance_Pay-F3BA2F?style=for-the-badge&logo=binance&logoColor=black" alt="Binance Pay" />
-    <img src="https://img.shields.io/badge/Zinli-FF5A00?style=for-the-badge&logoColor=white" alt="Zinli" />
-  </p>
-  <p>📧 <b>Correo Binance / Zinli:</b> <code>angeljrojasm@gmail.com</code></p>
+  <p>🟡 <b>Binance Pay</b> &nbsp;|&nbsp; 🟠 <b>Zinli</b></p>
+  <p>📧 <b>Correo:</b> <code>angeljrojasm@gmail.com</code></p>
 </blockquote>
 
 <blockquote>
   <h4>🇻🇪 Apoyo Nacional (Venezuela)</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Banco_de_Venezuela_(0102)-D32F2F?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Banco de Venezuela" />
-  </p>
-  <p>
-    📱 <b>Pago Móvil:</b> Banco <code>0102</code> &nbsp;|&nbsp; Cédula <code>V-30.731.428</code> &nbsp;|&nbsp; Teléfono <code>0412-8422856</code>
-  </p>
+  <p>🏦 <b>Banco de Venezuela (0102)</b></p>
+  <p>📱 <b>Pago Móvil:</b> Banco <code>0102</code> &nbsp;|&nbsp; Cédula <code>V-30.731.428</code> &nbsp;|&nbsp; Teléfono <code>0412-8422856</code></p>
 </blockquote>
 
 <div align="center">
   <br>
-  <img src="https://img.shields.io/badge/Hecho_con_%E2%9D%A4%EF%B8%8F_y_c%C3%B3digo_desde_Venezuela-0F172A?style=for-the-badge" alt="Hecho en Venezuela" />
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:0284C7,100:0F172A&height=110&section=footer" width="100%" alt="Footer Angel Rojas" />
+  <p><b>❤️ Hecho con código desde Venezuela 🇻🇪</b></p>
 </div>
