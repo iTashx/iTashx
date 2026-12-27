@@ -7,7 +7,7 @@
 
   <!-- SOLO BOTONES CON ENLACE REAL -->
   <p>
-    <a href="https://omnigestion.pages.dev"><img src="https://img.shields.io/badge/OmniGesti%C3%B3n_SaaS-0284C7?style=for-the-badge&logo=cloudflare&logoColor=white" alt="OmniGestión SaaS" /></a>
+    <a href="https://omnigestion.pages.dev/promo/"><img src="https://img.shields.io/badge/OmniGesti%C3%B3n_SaaS-0284C7?style=for-the-badge&logo=cloudflare&logoColor=white" alt="OmniGestión SaaS" /></a>
     <a href="https://wa.me/584128422856"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
     <a href="https://www.youtube.com/@Trading-Binarias-Forex"><img src="https://img.shields.io/badge/Trading_%26_Forex-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Trading" /></a>
     <a href="https://www.youtube.com/@MasterKsGaming"><img src="https://img.shields.io/badge/Gaming_%26_Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Gaming" /></a>
@@ -52,10 +52,10 @@
 | :--- | :--- | :--- |
 | **OmniGestión SaaS** | Plataforma Multi-Tenant (10 Rubros) | 🟢 Producción `v70.26` |
 | **Sistema POS Comercial** | Desktop Instalable (`.exe`) | 🟢 Producción `v6` |
-| **JARVIS × ITACHI** | IA Dual, Visión Artificial &amp; UI 3D | 🟢 Producción `2.0` |
+| **JARVIS × ITACHI** | IA Dual, Visión Artificial &amp; UI 3D | 🟢 Producción `Mark LVII` |
 | **Angel Deck** | Stream Deck PC + Android (USB/Wi-Fi) | 🟢 Producción `v1.12.0` |
 | **Control de Contratos** | Gestión Corporativa Estilo SAP (Python) | 🟢 Operativo |
-| **Sistema Escolar MVC** | Plataforma Académica Web (PHP/MySQL) | 🟢 Producción `V1.0`  |
+| **Sistema Escolar MVC** | Plataforma Académica Web (PHP/MySQL) | 🟢 100% Operativo |
 | **Control de Rutas Web** | Operación y Logística Privada | 🟢 En Producción |
 
 ---
@@ -89,7 +89,7 @@
 
   <a href="#-"><img src="https://skillicons.dev/icons?i=js,html,css,react,tailwind,vite,supabase,cloudflare,postgres&perline=5" alt="Stack OmniGestión" /></a>
   <br><br>
-  <a href="https://omnigestion.pages.dev"><img src="https://img.shields.io/badge/Abrir_OmniGesti%C3%B3n-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir OmniGestión" /></a>
+  <a href="https://omnigestion.pages.dev/promo/"><img src="https://img.shields.io/badge/Abrir_OmniGesti%C3%B3n-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir OmniGestión" /></a>
 </blockquote>
 
 <br>
