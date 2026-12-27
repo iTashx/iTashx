@@ -52,10 +52,10 @@
 | :--- | :--- | :--- |
 | **OmniGestión SaaS** | Plataforma Multi-Tenant (10 Rubros) | 🟢 Producción `v70.26` |
 | **Sistema POS Comercial** | Desktop Instalable (`.exe`) | 🟢 Producción `v6` |
-| **JARVIS × ITACHI** | IA Dual, Visión Artificial &amp; UI 3D | 🟢 Producción `Mark LVII` |
+| **JARVIS × ITACHI** | IA Dual, Visión Artificial &amp; UI 3D | 🟢 Producción `2.0` |
 | **Angel Deck** | Stream Deck PC + Android (USB/Wi-Fi) | 🟢 Producción `v1.12.0` |
 | **Control de Contratos** | Gestión Corporativa Estilo SAP (Python) | 🟢 Operativo |
-| **Sistema Escolar MVC** | Plataforma Académica Web (PHP/MySQL) | 🟢 100% Operativo |
+| **Sistema Escolar MVC** | Plataforma Académica Web (PHP/MySQL) | 🟢 Producción `V1.0`  |
 | **Control de Rutas Web** | Operación y Logística Privada | 🟢 En Producción |
 
 ---
