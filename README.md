@@ -219,7 +219,7 @@
   </ul>
   <br>
   <p>
-    <a href="https://asignacionderutas.shop"><img src="https://img.shields.io/badge/Visitar_Plataforma_Web-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Gestión de Rutas" /></a>
+    <a href=""><img src="https://img.shields.io/badge/Visitar_Plataforma_Web-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Gestión de Rutas" /></a>
     <img src="https://img.shields.io/badge/Enfoque-Log%C3%ADstica_%26_Operaciones-0F172A?style=for-the-badge" alt="Logística" />
     <img src="https://img.shields.io/badge/Estado-En_Producci%C3%B3n-16A34A?style=for-the-badge" alt="Producción" />
   </p>
