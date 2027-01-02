@@ -118,7 +118,6 @@
 
 ---
 
-
 <a id="ia-hardware"></a>
 ## 🤖 Inteligencia Artificial, Visión &amp; Ecosistema PC + Móvil
 
@@ -181,69 +180,77 @@
 
 ---
 
-
-<a id="ia-hardware"></a>
-## 🤖 Inteligencia Artificial, Visión &amp; Ecosistema PC + Móvil
+<a id="corporativo"></a>
+## 🏛️ Sistemas Corporativos &amp; Institucionales
 
 <blockquote>
-  <h3>🧠 JARVIS × ITACHI — Ecosistema Dual de IA, Visión Artificial &amp; Automatización</h3>
-  <p>🎙️ <b>¿Qué es?</b> Asistente inteligente de escritorio para Windows con <b>arquitectura dual en vivo (Modo JARVIS ↔ Modo ITACHI)</b> que une voz en tiempo real, interfaz espacial 3D, LLMs locales y en la nube, visión artificial, trading asistido y automatización total del PC.</p>
-
+  <h3>📑 Sistema de Control de Contratos Corporativos (Estilo SAP · Python)</h3>
+  <p>🏢 <b>¿Qué es?</b> Aplicación de escritorio en <b>Python</b> para registro, control y administración estructurada de contratos y procesos operativos, inspirada en el flujo administrativo del entorno <b>SAP</b> (referencia de la industria petrolera / PDVSA).</p>
   <ul>
-    <li>👁️ <b>Hot-Swap por Voz (JARVIS ↔ ITACHI):</b> Alterna sin reiniciar entre <b>Modo JARVIS</b> (HUD Reactor 3D con sincronización labial) y <b>Modo ITACHI PRO</b> (interfaz espacial nativa <b>Direct3D 11</b> con Sharingan reactivo al audio, puntero 3D y pensamiento profundo).</li>
-    <li>⚡ <b>IA Híbrida (Nube + Local):</b> Combina <b>Gemini Live API</b> con modelos <b>.gguf locales (llama.cpp + CUDA)</b>, liberación inteligente de VRAM para juegos/OBS y voz 100% offline opcional (Whisper + Piper).</li>
-    <li>🖐️ <b>Visión Artificial &amp; Control Total:</b> <b>OpenCV + MediaPipe</b> para Air Mouse y gestos sin teclado ni ratón, autenticación biométrica <b>Face ID</b> y panel remoto por <b>código QR (FastAPI)</b>.</li>
-    <li>🧩 <b>Núcleo Modular &amp; Seguro:</b> <b>87 plugins modulares</b>, <b>35 acciones nativas</b> y <b>16 bases de datos SQLite</b>, con Guardián de Emergencia (<code>Ctrl+Alt+End</code>), sistema Undo y licencia por <b>HWID</b>.</li>
+    <li>📂 <b>Control Contractual:</b> Organización estructurada de expedientes, seguimiento operativo y validaciones administrativas.</li>
+    <li>📊 <b>Estándar Corporativo Ágil:</b> Lleva la trazabilidad de un flujo estilo SAP a una herramienta independiente, rápida y adaptable.</li>
   </ul>
-
-  <details>
-    <summary><b>🔍 Ver Agentes Autónomos, Trading e Integraciones</b></summary>
-    <br>
-    <ul>
-      <li>👨‍💻 <b>Equipo de Ingeniería PRO:</b> Agentes multi-rol (Planificador, Programador, QA, Tester, DevOps, DBA) con tareas en segundo plano y checkpoints persistentes.</li>
-      <li>📈 <b>Trading &amp; Ojo de Dios:</b> Monitoreo multi-broker (Binance, IQ Option), visión continua de gráficos y panel <code>gods_eye_view</code>.</li>
-      <li>🔗 <b>Integraciones:</b> Google Workspace (Gmail, Calendar, Drive, YouTube en HUD), WhatsApp, Telegram, n8n, IoT (TinyTuya/MQTT), ofimática (Excel/Word/PDF/PPT) y auto-diagnóstico de hardware.</li>
-    </ul>
-  </details>
-
   <br>
-  <p>🟢&nbsp;<b>Producción</b> · 👁️&nbsp;<b>JARVIS&nbsp;↔&nbsp;ITACHI&nbsp;PRO</b> · 🧠&nbsp;<b>Gemini&nbsp;Live&nbsp;+&nbsp;.gguf&nbsp;Local</b> · 🧩&nbsp;<b>87&nbsp;Plugins&nbsp;·&nbsp;16&nbsp;DBs</b></p>
-
-  <a href="#-"><img src="https://skillicons.dev/icons?i=py,qt,sqlite,fastapi,opencv&perline=5" alt="Stack Jarvis Itachi" /></a>
-  <br><br>
-  <a href="https://www.youtube.com/watch?v=N3RAyDBUNJI"><img src="https://img.shields.io/badge/Ver_Demo_en_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo Jarvis" /></a>
+  <p>🟢&nbsp;<b>Producción</b> · 🏢&nbsp;<b>Flujo&nbsp;Estilo&nbsp;SAP</b> · 📑&nbsp;<b>Gestión&nbsp;Contractual</b></p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=py,sqlite&perline=5" alt="Stack Contratos" /></a>
 </blockquote>
 
 <br>
 
 <blockquote>
-  <h3>📱 Angel Deck — Convierte tu Android en un Stream Deck (Windows + Electron)</h3>
-  <p>🎛️ <b>¿Qué es?</b> Aplicación de escritorio en <b>Electron</b> que transforma cualquier teléfono Android en un <b>Stream Deck táctil personalizable</b>, conectado al PC por <b>USB/ADB</b> o <b>Wi-Fi con código QR</b>.</p>
-
+  <h3>🏫 Sistema de Gestión Académica &amp; Control Escolar (Web MVC)</h3>
+  <p>🎓 <b>¿Qué es?</b> Plataforma web institucional en <b>PHP 8 (MVC nativo) y MySQL</b> para digitalizar matrícula, cálculo de calificaciones por lapsos y emisión de boletines oficiales imprimibles o en PDF.</p>
   <ul>
-    <li>⚡ <b>Editor Visual sin Programar:</b> <b>12 tipos de página</b> (botones, reloj, clima, hardware, redes, widgets, reproduciendo ahora, Discord, YouTube, visualizador y caja de sonido), <b>13 acciones</b> y <b>59 presets</b> listos.</li>
-    <li>📊 <b>Telemetría &amp; Integraciones:</b> Monitor en vivo (CPU/GPU/RAM/Temp/Red), <b>Spotify OAuth2 + SMTC</b>, <b>Discord RPC</b> (mute/deafen), OBS WebSocket v5, clima Open-Meteo y métricas de <b>21 plataformas</b>.</li>
-    <li>🔊 <b>Audio Remoto &amp; Visualizador:</b> Transmisión de audio del PC al celular por <b>PCM estéreo 48 kHz</b> (Web Audio API) más espectro de frecuencias en tiempo real (~30 fps).</li>
-    <li>🔒 <b>Seguridad &amp; Licencia Propia:</b> Licenciamiento <b>RSA-2048 ligado a Machine ID</b> (re-verificación periódica + anti-cambio de reloj), <b>PIN por botón</b>, secretos cifrados con <b>DPAPI</b> y empaquetado portable o instalador NSIS.</li>
+    <li>👥 <b>Roles (RBAC) &amp; Expedientes:</b> Perfiles de <b>Administrador, Docente y Alumno</b>, borrado lógico sin pérdida de historial y motor evaluativo en escala 0–20.</li>
+    <li>🖨️ <b>Boletines CSS Print:</b> Generación directa en formato carta u oficio con cabeceras y firmas oficiales.</li>
+    <li>🔒 <b>Blindaje &amp; Licencia HWID:</b> PDO (Prepared Statements), Bcrypt, auditoría automática con <b>Triggers en MySQL 3FN</b> y licenciamiento <b>HWID + RSA-PSS-SHA256 + HMAC</b> en PHP puro.</li>
   </ul>
-
-  <details>
-    <summary><b>🔍 Ver arquitectura PC ↔ Android y gestos táctiles</b></summary>
-    <br>
-    <ul>
-      <li>🔌 <b>Conexión Dual:</b> Túnel reverso automático por <code>adb reverse</code> vía USB o servidor local HTTP + SSE + PCM por Wi-Fi con clave LAN, cookie HttpOnly y protección anti DNS-rebinding.</li>
-      <li>👆 <b>Experiencia Táctil:</b> Toque corto/largo, deslizamiento horizontal para páginas, deslizamiento vertical para volumen, modo nocturno programado, wake lock y apps web con sesión persistente en Electron.</li>
-    </ul>
-  </details>
-
   <br>
-  <p>🟢&nbsp;<b>Producción</b> · 🔌&nbsp;<b>USB/ADB&nbsp;&amp;&nbsp;Wi-Fi&nbsp;QR</b> · 🎛️&nbsp;<b>12&nbsp;Páginas&nbsp;·&nbsp;59&nbsp;Presets</b> · 🔐&nbsp;<b>RSA-2048&nbsp;+&nbsp;Machine&nbsp;ID</b></p>
+  <p>🟢&nbsp;<b>Producción</b> · 🐘&nbsp;<b>PHP&nbsp;8&nbsp;MVC&nbsp;&amp;&nbsp;MySQL&nbsp;3FN</b> · 🔐&nbsp;<b>HWID&nbsp;+&nbsp;RSA-PSS-SHA256</b></p>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=php,mysql,html,css,bootstrap,js,py&perline=4" alt="Stack Escolar" /></a>
+</blockquote>
 
-  <a href="#-"><img src="https://skillicons.dev/icons?i=electron,js,html,css,nodejs,android,powershell&perline=4" alt="Stack Angel Deck" /></a>
+<br>
+
+<blockquote>
+  <h3>🗺️ Sistema Web de Control y Asignación de Rutas (Uso Privado)</h3>
+  <p>🚚 Plataforma web privada en producción para planificación, control operativo y asignación diaria de rutas laborales desde teléfono o computadora.</p>
+  <p>🟢&nbsp;<b>Producción</b> · 📍&nbsp;<b>Logística&nbsp;Diaria</b> · 🔒&nbsp;<b>Acceso&nbsp;Privado</b></p>
 </blockquote>
 
 ---
 
+<a id="stack"></a>
+## 🛠️ Stack Tecnológico &amp; Especialización
+
+<div align="center">
+
+  <b>🌐 Web, SaaS &amp; Frameworks</b><br><br>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,angular,php,bootstrap,nodejs,fastapi&perline=6" alt="Web Stack" /></a>
+  <br><br>
+
+  <b>🖥️ Desktop, Móvil &amp; Bases de Datos</b><br><br>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=py,electron,flutter,dart,android,qt,postgres,supabase,mysql,sqlite,powershell,bash&perline=6" alt="Desktop y Bases de Datos" /></a>
+  <br><br>
+
+  <b>☁️ Cloud, DevOps &amp; Herramientas</b><br><br>
+  <a href="#-"><img src="https://skillicons.dev/icons?i=cloudflare,vscode,linux,docker,git,github,postman&perline=4" alt="Cloud y DevOps" /></a>
+  <br><br>
+
+  <b>🧠 IA, Visión Artificial, Seguridad &amp; QA</b><br><br>
+  <p>
+    ✨&nbsp;<code>Google Gemini API</code> ·
+    🦙&nbsp;<code>llama.cpp / GGUF (CUDA)</code> ·
+    👁️&nbsp;<code>OpenCV + MediaPipe</code> ·
+    🛡️&nbsp;<code>PostgreSQL RLS / FORCE RLS</code> ·
+    🔐&nbsp;<code>RSA-2048 &amp; HWID</code> ·
+    🧪&nbsp;<code>Pruebas Automatizadas / E2E</code> ·
+    🌙&nbsp;<code>Lua Scripting</code>
+  </p>
+
+</div>
+
+---
 
 <a id="servicios"></a>
 ## 💼 Servicios Profesionales
